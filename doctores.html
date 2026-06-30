@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Directorio Médico | Hospital Loma Linda</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>🏥 Loma Linda</h2>
+
+    <a href="index.html">🏠 Inicio</a>
+    <a href="citas.html">📅 Citas</a>
+    <a href="doctores.html">👨‍⚕️ Doctores</a>
+    <a href="chat.html">💬 Chat Médico</a>
+    <a href="perfil.html">👤 Perfil</a>
+    <a href="urgencias.html">🚑 Urgencias</a>
+    <a href="laboratorio.html">🧪 Laboratorio</a>
+   
+
+</div>
+
+<div class="main">
+
+<h1>👨‍⚕️ Directorio Médico</h1>
+
+<input
+type="text"
+id="buscarDoctor"
+placeholder="🔍 Buscar médico o especialidad..."
+class="buscador-doctor"
+onkeyup="buscarDoctor()">
+
+<div class="card doctor-card" data-doctor="ana lopez cardiologia">
+
+    <img src="img/doctora.jpeg" class="doctor-img" alt="Dra. Ana López">
+
+    <h3>👩‍⚕️ Dra. Ana López</h3>
+
+    <p><strong>Especialidad:</strong> Cardiología</p>
+
+    <p><strong>Horario:</strong> 8:00 AM - 4:00 PM</p>
+
+    <p style="color:gold;font-size:20px;">
+        ★★★★★
+    </p>
+
+    <p style="color:green;font-weight:bold;">
+        🟢 Disponible
+    </p>
+
+    <button
+    class="btn"
+    onclick="window.location.href='citas.html'">
+        📅 Agendar cita
+    </button>
+
+</div>
+
+<div class="card doctor-card" data-doctor="juan perez pediatria">
+
+    <img src="img/doctor1.jpeg" class="doctor-img" alt="Dr. Juan Pérez">
+
+    <h3>👨‍⚕️ Dr. Juan Pérez</h3>
+
+    <p><strong>Especialidad:</strong> Pediatría</p>
+
+    <p><strong>Horario:</strong> 9:00 AM - 5:00 PM</p>
+
+    <p style="color:gold;font-size:20px;">
+        ★★★★★
+    </p>
+
+    <p style="color:green;font-weight:bold;">
+        🟢 Disponible
+    </p>
+
+    <button
+    class="btn"
+    onclick="window.location.href='citas.html'">
+        📅 Agendar cita
+    </button>
+
+</div>
+
+<div class="card doctor-card" data-doctor="maria gonzalez ginecologia">
+
+    <img src="img/doctor2.jpeg" class="doctor-img" alt="Dra. María González">
+
+    <h3>👩‍⚕️ Dra. María González</h

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LomaBot | Hospital Loma Linda</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+<div class="logo">
+
+<img src="img/logo.jpeg" alt="Logo">
+
+<div>
+<h2>Hospital Loma Linda</h2>
+<p>Asistente Virtual</p>
+</div>
+
+</div>
+
+<div class="topbar-right">
+
+<div class="usuario">
+👤 Elena
+</div>
+
+</div>
+
+</header>
+
+<div class="sidebar">
+
+<h2>🏥 Loma Linda</h2>
+
+<a href="index.html">🏠 Inicio</a>
+<a href="citas.html">📅 Citas</a>
+<a href="doctores.html">👨‍⚕️ Doctores</a>
+<a href="chat.html">💬 Chat Médico</a>
+<a href="perfil.html">👤 Perfil</a>
+<a href="urgencias.html">🚑 Urgencias</a>
+<a href="laboratorio.html">🧪 Laboratorio</a>
+
+</div>
+
+<div class="main">
+
+<h1>🩺 LomaBot | Asistente Virtual</h1>
+
+<div class="card">
+
+<div id="chatBox" class="chat-box">
+
+<div id="bienvenidaBot" class="mensaje-bot">
+👨‍⚕️ Hola 👋
+
+Soy LomaBot, tu asistente virtual del Hospital Loma Linda.
+
+Puedo orientarte sobre:
+
+💊 Medicamentos
+
+👨‍⚕️ Especialidades
+
+🧪 Laboratorio
+
+📅 Citas
+
+🚑 Urgencias
+
+😊 ¿En qué puedo ayudarte?
+</div>
+
+</div>
+
+<div class="chat-acciones">
+
+<button class="btn" onclick="preguntaRapida('Quiero agendar una cita')">
+📅 Cita
+</button>
+
+<button class="btn" onclick="preguntaRapida('Necesito un doctor')">
+👨‍⚕️ Doctor
+</button>
+
+<button class="btn" onclick="preguntaRapida('Resultados de laboratorio')">
+🧪 Laboratorio
+</button>
+
+<button class="btn" onclick="preguntaRapida('Tengo una urgencia')">
+🚑 Urgencias
+</button>
+
+</div>
+
+<div class="chat-input-area">
+
+<input
+type="text"
+id="mensaje"
+class="chat-input"
+placeholder="Escribe tu mensaje..."
+onkeypress="if(event.key==='Enter'){enviarMensaje();}">
+
+<button
+class="btn"
+onclick="enviarMensaje()">
+Enviar
+</button>
+
+</div>
+
+<br>
+
+<button
+class="btn"
+onclick="borrarChat()">
+🗑️ Borrar conversación
+</button>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<p>
+© 2026 Hospital Loma Linda | Portal del Paciente
+</p>
+
+<p>
+Desarrollado por Elena Velázquez Alvarado
+</p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

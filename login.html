@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciar sesión | Hospital Loma Linda</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="login-body">
+
+<div class="login-container">
+
+    <img
+src="img/logo.jpeg"
+class="login-logo"
+alt="Logo Hospital Loma Linda">
+
+    <h1>Hospital Loma Linda</h1>
+
+    <p>Portal del Paciente</p>
+
+    <input
+    type="text"
+    id="usuario"
+    placeholder=" Nombre de usuario">
+    <required>
+
+   <input
+    type="password"
+    id="password"
+    placeholder="Contraseña">
+    <required>
+
+<button
+    type="button"
+    class="btn"
+    onclick="mostrarPassword()">
+    👁️ Mostrar contraseña
+</button>
+
+<br><br>
+<button
+    class="btn"
+    onclick="iniciarSesion()">
+    Iniciar sesión
+</button>
+</div>
+<footer class="footer">
+
+    <p>
+        © 2026 Hospital Loma Linda |
+        Portal del Paciente
+    </p>
+
+    <p>
+        Desarrollado por
+        Elena Velázquez Alvarado
+    </p>
+
+</footer>
+<script src="app.js"></script>
+
+</body>
+</html>

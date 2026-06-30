@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel Administrativo</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+<div class="logo">
+
+<img src="img/logo.jpeg" alt="Logo">
+
+<div>
+<h2>Hospital Loma Linda</h2>
+<p>Panel Administrativo</p>
+</div>
+
+</div>
+
+<div class="topbar-right">
+<div class="usuario">
+👨‍💼 Administrador
+</div>
+</div>
+
+</header>
+
+<div class="sidebar">
+
+<h2>🏥 Administración</h2>
+
+<a href="admin.html">📊 Dashboard</a>
+<a href="doctores.html">👨‍⚕️ Médicos</a>
+<a href="citas.html">📅 Citas</a>
+<a href="laboratorio.html">🧪 Laboratorio</a>
+<a href="index.html">🏠 Portal Paciente</a>
+
+</div>
+
+<div class="main">
+
+<h1>📊 Panel Administrativo</h1>
+
+<div class="dashboard">
+
+<div class="stat-card">
+<h2>👥</h2>
+<h3 class="contador" data-target="1245">0</h3>
+<p>Pacientes registrados</p>
+</div>
+
+<div class="stat-card">
+<h2>👨‍⚕️</h2>
+<h3 class="contador" data-target="38">0</h3>
+<p>Médicos activos</p>
+</div>
+
+<div class="stat-card">
+<h2>📅</h2>
+<h3 class="contador" data-target="67">0</h3>
+<p>Citas de hoy</p>
+</div>
+
+<div class="stat-card">
+<h2>🧪</h2>
+<h3 class="contador" data-target="152">0</h3>
+<p>Estudios realizados</p>
+</div>
+
+</div>
+
+</div>
+<div class="card">
+
+    <h2>📈 Citas por especialidad</h2>
+
+    <canvas id="graficaCitas"></canvas>
+
+</div>
+<div class="card">
+
+    <h2>📋 Citas del día</h2>
+
+    <table class="tabla-lab">
+
+        <tr>
+            <th>Hora</th>
+            <th>Paciente</th>
+            <th>Doctor</th>
+            <th>Estado</th>
+        </tr>
+
+        <tr>
+            <td>09:00 AM</td>
+            <td>Elena Velázquez</td>
+            <td>Dra. Ana López</td>
+            <td class="ok">Confirmada</td>
+        </tr>
+
+        <tr>
+            <td>10:30 AM</td>
+            <td>Carlos Ruiz</td>
+            <td>Dr. Juan Pérez</td>
+            <td class="alerta">En espera</td>
+        </tr>
+
+        <tr>
+            <td>12:00 PM</td>
+            <td>María Gómez</td>
+            <td>Dr. Alejandro López</td>
+            <td class="ok">Confirmada</td>
+        </tr>
+
+    </table>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<footer class="footer">
+
+    <p>
+        © 2026 Hospital Loma Linda |
+        Portal del Paciente
+    </p>
+
+    <p>
+        Desarrollado por
+        Elena Velásquez Hernández
+    </p>
+
+</footer>
+<script src="app.js"></script>
+
+</body>
+
+</html>

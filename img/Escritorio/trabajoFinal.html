@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CERO-SPOILERS</title>
+
+<style>
+
+/* ESTILO GENERAL */
+body{
+background-color:black;
+color:white;
+font-family:Arial,sans-serif;
+margin:0;
+}
+
+/* TITULO */
+.titulo{
+color:#E50914;
+text-align:center;
+font-family:Arial Black;
+letter-spacing:4px;
+text-shadow:2px 2px 8px black;
+padding:20px;
+}
+
+/* MENU */
+.menu{
+background-color:#111;
+padding:15px;
+text-align:center;
+}
+
+.menu a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.menu a:hover{
+color:red;
+}
+
+/* SECCIONES */
+.seccion{
+background-color:#1a1a1a;
+margin:30px;
+padding:20px;
+border-radius:10px;
+}
+
+.seccion h2{
+border-left:6px solid red;
+padding-left:10px;
+}
+
+/* BOTONES */
+.button{
+background:red;
+border:none;
+color:white;
+padding:10px 20px;
+cursor:pointer;
+}
+
+/* TABLA */
+
+table{
+border-collapse:collapse;
+margin:auto;
+}
+
+th,td{
+border:1px solid white;
+padding:10px;
+}
+
+/* ESTILO DE OTRO EJERCICIO */
+
+.titulo2{
+font-size:24px;
+font-family:Arial,sans-serif;
+text-align:center;
+color:blue;
+}
+
+.lineas{
+font-family:Arial,sans-serif;
+color:red;
+margin-left:80px;
+}
+
+</style>
+
+<script>
+function abrirImagen(){
+
+var color=document.getElementById("color").value;
+
+if(color==="rojo")
+window.open("https://via.placeholder.com/300/FF0000");
+
+if(color==="azul")
+window.open("https://via.placeholder.com/300/0000FF");
+
+if(color==="verde")
+window.open("https://via.placeholder.com/300/00FF00");
+
+}
+</script>
+
+</head>
+
+<body>
+
+<h1 class="titulo">CERO-SPOILERS</h1>
+
+<div class="menu">
+<a href="#inicio">Inicio</a>
+<a href="#peliculas">Películas</a>
+<a href="#videos">Videos</a>
+<a href="#contacto">Contacto</a>
+</div>
+
+<!-- INICIO -->
+<div class="seccion" id="inicio">
+
+<p style="color:#aaa;font-style:italic;">
+Recomendaciones de películas para un MEGA DOMINGO sin spoilers
+</p>
+
+<p style="font-size:40px;font-weight:bold;">
+UN POCO DE MAGIA EN TU CASA
+</p>
+
+</div>
+
+<!-- PELICULAS -->
+<div class="seccion" id="peliculas">
+
+<h2>Películas recomendadas</h2>
+
+<img src="https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_SL1500_.jpg" width="180">
+<p>Avengers</p>
+
+<img src="https://m.media-amazon.com/images/I/81YOuOGFCJL._AC_SL1500_.jpg" width="180">
+<p>Harry Potter</p>
+
+<img src="https://m.media-amazon.com/images/I/81rEhhwbubL._AC_SL1500_.jpg" width="180">
+<p>Spider-Man</p>
+
+</div>
+
+<!-- VIDEO -->
+<div class="seccion" id="videos">
+
+<h2>Video sin spoilers</h2>
+
+<video width="700" controls>
+<source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<!-- TABLA -->
+<div class="seccion">
+
+<h2>Información</h2>
+
+<table>
+
+<tr>
+<th>Nombre</th>
+<th>Apellido</th>
+<th>Email</th>
+</tr>
+
+<tr>
+<td>Liliana Elena</td>
+<td>Gómez Velázquez</td>
+<td>lily2005@gmail.com</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- FORMULARIO -->
+
+<div class="seccion">
+
+<h2>Contáctanos</h2>
+
+<form>
+
+<label>Nombre</label><br>
+<input type="text" placeholder="Escribe tu nombre"><br><br>
+
+<label>Edad</label><br>
+<input type="number" min="18" max="99"><br><br>
+
+<label>Email</label><br>
+<input type="email" placeholder="Inserta tu email"><br><br>
+
+<label>Contraseña</label><br>
+<input type="password" minlength="8"><br><br>
+
+<label>Fecha nacimiento</label><br>
+<input type="date"><br><br>
+
+<label>Color favorito</label><br>
+<input type="color"><br><br>
+
+</form>
+
+</div>
+
+<!-- SELECTOR DE COLOR -->
+
+<div class="seccion">
+
+<h2>ELIGE UN COLOR Y DESCUBRE TU PELÍCULA</h2>
+
+<select id="color" onchange="abrirImagen()">
+
+<option value="">Selecciona</option>
+<option value="rojo">Rojo</option>
+<option value="azul">Azul</option>
+<option value="verde">Verde</option>
+
+</select>
+
+</div>
+
+<!-- LISTAS -->
+
+<div class="seccion">
+
+<h2>Ejemplo de listas</h2>
+
+<p>Lista ordenada</p>
+
+<ol>
+<li>Precalentar el horno</li>
+<li>Mezclar ingredientes</li>
+<li>Hornear 30 minutos</li>
+</ol>
+
+<ol type="A">
+<li>Primer paso</li>
+<li>Segundo paso</li>
+</ol>
+
+<ol type="i">
+<li>Primer paso</li>
+<li>Segundo paso</li>
+</ol>
+
+<dl>
+
+</dl>
+
+</div>
+
+<!-- BOTON JS -->
+
+<div class="seccion">
+
+<h2>Botón de prueba</h2>
+
+<input type="button" value="Hacer clic"
+onclick="alert('¡Hola!')">
+
+</div>
+
+<!-- ESTILOS -->
+
+<div class="seccion">
+
+<div class="titulo2">Reglas con selectores</div>
+
+<p class="lineas">
+Los selectores permiten seleccionar elementos individuales
+</p>
+
+<p class="lineas">
+También pueden usarse con class o id
+</p>
+
+</div>
+
+<!-- CONTACTO -->
+
+<div class="seccion" id="contacto">
+
+<h2>Contacto</h2>
+
+<p>
+
+Melanie Elena Gómez Velázquez<br>
+Tel: 5585741203<br>
+Correo: elenitagomez9@gmail.com
+
+</p>
+
+</div>
+
+</body>
+</html>

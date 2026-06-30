@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documento</title>
+</head>
+
+<body>
+
+<section>
+<h3>Contactanos</h3>
+
+<form action="" method="post" enctype="multipart/form-data">
+
+<div style="background-color:red; margin:10px 0; padding:10px 0;">
+<label style="color:#fff;" for="campo_nombre">Nombre</label>
+<input name="nombre" id="campo_nombre" type="text" 
+placeholder="Escribe tu nombre" maxlength="50" minlength="4"
+autocomplete="off" pattern="[A-Za-z]+" 
+style="width:300px; height:20px; font-size:18px;">
+</div>
+
+<div>
+<label for="phone-mask">Edad</label>
+<input name="edad" type="number" placeholder="Ingresa tu edad"
+id="phone-mask" min="18" max="99">
+</div>
+
+<div>
+<label for="campo_email">Email</label>
+<input type="email" placeholder="Inserta tu email"
+id="campo_email" autocomplete="off">
+</div>
+
+<div>
+<label for="campo_password">Contraseña</label>
+<input type="password" placeholder="Ingresa tu contraseña"
+id="campo_password" minlength="8"
+pattern="[A-Za-z0-9.* ]+">
+</div>
+
+<div>
+<label for="campo_dia_nacimiento">Fecha Nacimiento</label>
+<input type="date" id="campo_dia_nacimiento"
+min="1960-01-01" max="2030-12-31">
+</div>
+
+<div>
+<label for="campo_hora_nacimiento">Hora Nacimiento</label>
+<input type="time" id="campo_hora_nacimiento">
+</div>
+
+<div>
+<label for="campo_nacimiento">Nacimiento</label>
+<input type="datetime-local" id="campo_nacimiento">
+</div>
+
+<div>
+<label for="campo_color_favorito">Color Favorito</label>
+<input type="color" id="campo_color_favorito" value="#ff0000">
+</div>
+
+<div>
+<label for="campo_dificultad">Pais</label>
+<select name="pais" id="campo_dificultad" required>
+<option value="">Selecciona un pais</option>
+<option value="México">México</option>
+<option value="USA" selected>Estados Unidos</option>
+</select>
+</div>
+
+<br>
+
+<div>
+<p>Selecciona tu sexo</p>
+
+<label for="campo_masculino">
+<img src="https://img.icons8.com/ios-glyphs/512/pixel-man.png"
+width="24px" alt="">
+</label>
+<input name="sexo" type="radio" id="campo_masculino"
+value="Masculino" checked>
+
+<label for="campo_femenino">Femenino</label>
+<input name="sexo" type="radio" id="campo_femenino"
+value="F">
+</div>
+
+</form>
+</section>
+
+</body>
+</html>

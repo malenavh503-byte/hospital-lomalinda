@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Laboratorio | Hospital Loma Linda</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+
+        <img src="img/logo.jpeg" alt="Logo Hospital">
+
+        <div>
+            <h2>Hospital Loma Linda</h2>
+            <p>Portal del Paciente</p>
+        </div>
+
+    </div>
+
+    <div class="topbar-right">
+
+        <div class="usuario">
+            👤 Elena
+        </div>
+
+    </div>
+
+</header>
+
+<div class="sidebar">
+
+    <h2>🏥 Loma Linda</h2>
+
+    <a href="index.html">🏠 Inicio</a>
+    <a href="citas.html">📅 Citas</a>
+    <a href="doctores.html">👨‍⚕️ Doctores</a>
+    <a href="chat.html">💬 Chat Médico</a>
+    <a href="perfil.html">👤 Perfil</a>
+    <a href="urgencias.html">🚑 Urgencias</a>
+    <a href="laboratorio.html">🧪 Laboratorio</a>
+
+</div>
+
+<div class="main">
+
+    <h1>🧪 Resultados de Laboratorio</h1>
+
+    <div class="card">
+
+        <h2>Análisis Clínicos</h2>
+
+        <table class="tabla-lab">
+
+            <tr>
+                <th>Estudio</th>
+                <th>Resultado</th>
+                <th>Estado</th>
+            </tr>
+
+            <tr>
+                <td>Glucosa</td>
+                <td>92 mg/dL</td>
+                <td class="ok">✅ Normal</td>
+            </tr>
+
+            <tr>
+                <td>Colesterol</td>
+                <td>180 mg/dL</td>
+                <td class="ok">✅ Normal</td>
+            </tr>
+
+            <tr>
+                <td>Hemoglobina</td>
+                <td>14.2 g/dL</td>
+                <td class="ok">✅ Normal</td>
+            </tr>
+
+            <tr>
+                <td>Vitamina D</td>
+                <td>18 ng/mL</td>
+                <td class="alerta">⚠ Baja</td>
+            </tr>
+
+        </table>
+
+        <br>
+
+        <button
+        class="btn"
+        onclick="alert('El archivo PDF se descargará próximamente.')">
+            📄 Descargar PDF
+        </button>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+
+    <p>
+        © 2026 Hospital Loma Linda | Portal del Paciente
+    </p>
+
+    <p>
+        Desarrollado por Elena Velázquez Alvarado
+    </p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

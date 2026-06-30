@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CERO-SPOILERS</title>
+
+<style>
+/* ESTILO GENERAL */
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* TÍTULO PRINCIPAL */
+.titulo {
+    color: #E50914;
+    text-align: center;
+    font-family: Arial Black, Arial;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 8px black;
+    padding: 20px;
+}
+
+/* MENÚ */
+.menu {
+    background-color: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+/* SECCIONES */
+.seccion {
+    background-color: #1a1a1a;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* SUBTÍTULOS */
+.seccion h2 {
+    border-left: 6px solid red;
+    padding-left: 10px;
+}
+
+/* BOTÓN */
+.button {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* TABLA */
+table {
+    border-collapse: collapse;
+    margin: auto;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 10px;
+}
+</style>
+
+<script>
+function abrirImagen() {
+    var color = document.getElementById("color").value;
+
+    if (color === "rojo") window.open("https://via.placeholder.com/300/FF0000");
+    if (color === "azul") window.open("https://via.placeholder.com/300/0000FF");
+    if (color === "verde") window.open("https://via.placeholder.com/300/00FF00");
+}
+</script>
+</head>
+
+<body>
+
+<h1 class="titulo">CERO-SPOILERS</h1>
+
+<div class="menu">
+    <a href="#inicio">Inicio</a>
+    <a href="#peliculas">Películas</a>
+    <a href="#videos">Videos</a>
+    <a href="#contacto">Contacto</a>
+</div>
+
+<!-- INICIO -->
+<div class="seccion" id="inicio">
+    <p style="color:#aaa; font-style:italic;">
+        Recomendaciones de películas para un MEGA DOMINGO sin spoilers 
+    </p>
+    <p style="font-size:40px; font-weight:bold;">
+        UN POCO DE MAGIA EN TU CASA
+    </p>
+</div>
+
+<!-- PELÍCULAS -->
+<div class="seccion" id="peliculas">
+    <h2>Películas recomendadas</h2>
+
+    <img src="https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_SL1500_.jpg" width="180">
+    <p>Avengers</p>
+
+    <img src="https://m.media-amazon.com/images/I/81YOuOGFCJL._AC_SL1500_.jpg" width="180">
+    <p>Harry Potter</p>
+
+    <img src="https://m.media-amazon.com/images/I/81rEhhwbubL._AC_SL1500_.jpg" width="180">
+    <p>Spider-Man</p>
+</div>
+
+<!-- VIDEO -->
+<div class="seccion" id="videos">
+    <h2> Video sin spoilers</h2>
+
+    <video width="700" controls>
+        <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+    </video>
+</div>
+
+<!-- TABLA -->
+<div class="seccion">
+    <h2> Información</h2>
+
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Email</th>
+        </tr>
+        <tr>
+            <td>Liliana Elena</td>
+            <td>Gómez Velázquez</td>
+            <td>lily2005@gmail.com</td>
+        </tr>
+    </table>
+</div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documento</title>
+</head>
+
+<body>
+
+<section>
+<h3>Contactanos</h3>
+
+<form action="" method="post" enctype="multipart/form-data">
+
+<div style="background-color:red; margin:10px 0; padding:10px 0;">
+<label style="color:#fff;" for="campo_nombre">Nombre</label>
+<input name="nombre" id="campo_nombre" type="text" 
+placeholder="Escribe tu nombre" maxlength="50" minlength="4"
+autocomplete="off" pattern="[A-Za-z]+" 
+style="width:300px; height:20px; font-size:18px;">
+</div>
+
+<div>
+<label for="phone-mask">Edad</label>
+<input name="edad" type="number" placeholder="Ingresa tu edad"
+id="phone-mask" min="18" max="99">
+</div>
+
+<div>
+<label for="campo_email">Email</label>
+<input type="email" placeholder="Inserta tu email"
+id="campo_email" autocomplete="off">
+</div>
+
+<div>
+<label for="campo_password">Contraseña</label>
+<input type="password" placeholder="Ingresa tu contraseña"
+id="campo_password" minlength="8"
+pattern="[A-Za-z0-9.* ]+">
+</div>
+
+<div>
+<label for="campo_dia_nacimiento">Fecha Nacimiento</label>
+<input type="date" id="campo_dia_nacimiento"
+min="1960-01-01" max="2030-12-31">
+</div>
+
+<div>
+<label for="campo_hora_nacimiento">Hora Nacimiento</label>
+<input type="time" id="campo_hora_nacimiento">
+</div>
+
+<div>
+<label for="campo_nacimiento">Nacimiento</label>
+<input type="datetime-local" id="campo_nacimiento">
+</div>
+
+<div>
+<label for="campo_color_favorito">Color Favorito</label>
+<input type="color" id="campo_color_favorito" value="#ff0000">
+<!-- SELECTOR -->
+<div class="seccion">
+    <h2>ELIGE UN COLOR Y DESCUBRE QUE PELICULA TE TOCA VER EN UN DOMINGO DE CINE EN CASA</h2>
+    <select id="color" onchange="abrirImagen()">
+        <option value="">-- Selecciona --</option>
+        <option value="rojo">Rojo</option>
+        <option value="azul">Azul</option>
+        <option value="verde">Verde</option>
+    </select>
+</div>
+
+<!-- CONTACTO -->
+<div class="seccion" id="contacto">
+    <h2> Contacto</h2>
+<h2> Te dejamos nuestro contacto para sugerencias o recomendaciones</h2>
+    <p>
+        Melanie Elena Gómez Velázquez<br>
+        Tel: 5585741203<br>
+        Correo: elenitagomez9@gmail.com
+    </p>
+</div>
+
+</body>
+</html>

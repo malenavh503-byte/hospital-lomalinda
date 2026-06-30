@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CERO-SPOILERS</title>
+</head>
+
+<body bgcolor="black">
+
+<!-- CABECERA -->
+<div style="background-color:#DDEEFF; padding:15px;">
+    <h1 align="center"><b>Título de la web</b></h1>
+</div>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<table width="100%" height="600">
+<tr>
+
+<!-- MENÚ -->
+<td width="25%" bgcolor="#8000FF" valign="top">
+    <h3 style="color:white; text-align:center;">Menú</h3>
+
+    <p style="text-align:center;">
+        <a href="#inicio" style="color:white;">Inicio</a><br><br>
+        <a href="#contacto1" style="color:white;">Contacto 1</a><br><br>
+        <a href="#contacto2" style="color:white;">Contacto 2</a>
+    </p>
+</td>
+
+<!-- CONTENIDO -->
+<td width="75%" bgcolor="black" valign="top">
+
+<!-- INICIO -->
+<a name="inicio"></a>
+<h1 style="color:red;" align="center">CERO-SPOILERS</h1>
+
+<p style="color:blue;">
+    Página con las mejores referencias de películas para un MEGA DOMINGO (SIN SPOILERS)
+</p>
+
+<p style="font-size:20px; color:white;">Texto grande</p>
+
+<img src="imagen.jpg" width="300" height="200" alt="Películas">
+
+<br><br>
+
+<video controls width="400">
+    <source src="VIDEO_DE_PELICULAS.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+</video>
+
+<br><br>
+
+<table align="center" border="3">
+    <caption style="color:white;">Mi tabla</caption>
+    <tr>
+        <th style="color:red;">Nombre</th>
+        <th style="color:red;">Apellido</th>
+        <th style="color:red;">Email</th>
+    </tr>
+    <tr>
+        <td style="color:white;">Liliana Elena</td>
+        <td style="color:white;">Gómez Velázquez</td>
+        <td style="color:white;">lily2005@gmail.com</td>
+    </tr>
+</table>
+
+<br><br>
+
+<!-- CONTACTO 1 -->
+<a name="contacto1"></a>
+<h3 style="color:white;" align="center">Contacto</h3>
+<p style="color:white;" align="center">
+    <strong>
+    Melanie Gómez Aguilar<br>
+    Teléfono: 5585741203<br>
+    Correo: elenitaguera20@gmail.com
+    </strong>
+</p>
+
+<br><br>
+
+<!-- CONTACTO 2 -->
+<a name="contacto2"></a>
+<h3 style="color:white;" align="center">Contacto</h3>
+<p style="color:white;" align="center">
+    <strong>
+    Maria Elena Velazquez Hernandez<br>
+    Teléfono: 554567893<br>
+    Correo: marelena123@gmail.com
+    </strong>
+</p>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>

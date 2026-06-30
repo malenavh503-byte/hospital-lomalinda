@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Citas Médicas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🏥 Loma Linda</h2>
+
+    <a href="index.html">🏠 Inicio</a>
+    <a href="citas.html">📅 Citas</a>
+    <a href="doctores.html">👨‍⚕️ Doctores</a>
+    <a href="chat.html">💬 Chat Médico</a>
+    <a href="perfil.html">👤 Perfil</a>
+    <a href="urgencias.html">🚑 Urgencias</a>
+    <a href="laboratorio.html">🧪 Laboratorio</a>
+   
+</div>
+
+<div class="main">
+
+    <h1>📅 Agendar Cita</h1>
+
+    <p><strong>Paciente:</strong> Elena Velázquez Alvarado</p>
+
+    <div class="card">
+
+        <label>Doctor</label><br><br>
+
+        <select style="width:100%;padding:10px;" required>
+            <option>Dra. Ana López</option>
+            <option>Dr. Juan Pérez</option>
+            <option>Dr. Alejandro López</option>
+        </select>
+
+        <br><br>
+
+        <label>Especialidad</label><br><br>
+
+        <select style="width:100%;padding:10px;" required>
+            <option>Medicina General</option>
+            <option>Cardiología</option>
+            <option>Pediatría</option>
+            <option>Ginecología</option>
+            <option>Traumatología</option>
+        </select>
+
+        <br><br>
+
+        <label>Fecha</label><br><br>
+
+        <input
+        type="date"
+        style="width:100%;padding:10px;"
+        required>
+
+        <br><br>
+
+        <label>Hora</label><br><br>
+
+        <input
+        type="time"
+        style="width:100%;padding:10px;"
+        required>
+
+        <br><br>
+
+        <label>Teléfono</label><br><br>
+
+        <input
+        type="tel"
+        placeholder="6861234567"
+        style="width:100%;padding:10px;"
+        required>
+
+        <br><br>
+
+        <label>Motivo de la consulta</label><br><br>
+
+        <textarea
+        rows="4"
+        style="width:100%;padding:10px;"
+        placeholder="Describe brevemente tu motivo de consulta..."
+        required></textarea>
+
+        <br><br>
+
+        <label>Tipo de consulta</label><br><br>
+
+        <select style="width:100%;padding:10px;" required>
+            <option>Primera vez</option>
+            <option>Seguimiento</option>
+        </select>
+
+        <br><br>
+
+        <button
+        class="btn"
+        onclick="confirmarCita()">
+            ✅ Confirmar cita
+        </button>
+
+        <button
+        class="btn"
+        type="reset"
+        style="margin-left:10px;">
+            🧹 Limpiar
+        </button>
+
+    </div>
+
+    <h2>📋 Mis próximas citas</h2>
+
+    <div class="card">
+
+        <h3>🩺 Cardiología</h3>
+        <p>👩‍⚕️ Dra. Ana López</p>
+        <p>📅 30 de junio de 2026</p>
+        <p>🕙 10:30 AM</p>
+        <p style="color:green;">✅ Confirmada</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>🩺 Pediatría</h3>
+        <p>👨‍⚕️ Dr. Juan Pérez</p>
+        <p>📅 5 de julio de 2026</p>
+        <p>🕙 9:00 AM</p>
+        <p style="color:orange;">⏳ Pendiente</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>🩺 Ginecología</h3>
+        <p>👨‍⚕️ Dr. Alejandro López</p>
+        <p>📅 12 de julio de 2026</p>
+        <p>🕙 11:30 AM</p>
+        <p style="color:green;">✅ Confirmada</p>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+
+    <p>© 2026 Hospital Loma Linda | Portal del Paciente</p>
+
+    <p>Desarrollado por Elena Velázquez Alvarado</p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

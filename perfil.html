@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Perfil del Paciente</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+
+        <img src="img/logo.jpeg" alt="Logo Hospital">
+
+        <div>
+            <h2>Hospital Loma Linda</h2>
+            <p>Portal del Paciente</p>
+        </div>
+
+    </div>
+
+    <div class="topbar-right">
+
+        <div class="usuario">
+            👤 Elena
+        </div>
+
+    </div>
+
+</header>
+
+<div class="sidebar">
+
+    <h2>🏥 Loma Linda</h2>
+
+    <a href="index.html">🏠 Inicio</a>
+    <a href="citas.html">📅 Citas</a>
+    <a href="doctores.html">👨‍⚕️ Doctores</a>
+    <a href="chat.html">💬 Chat Médico</a>
+    <a href="perfil.html">👤 Perfil</a>
+    <a href="urgencias.html">🚑 Urgencias</a>
+    <a href="laboratorio.html">🧪 Laboratorio</a>
+
+</div>
+
+<div class="main">
+
+<h1>👤 Mi Perfil</h1>
+
+<div class="perfil-card">
+
+<img
+id="fotoPerfil"
+src="img/avatar.jpeg"
+class="avatar"
+alt="Foto del paciente">
+
+<br><br>
+
+<input
+type="file"
+id="subirFoto"
+accept="image/*"
+style="display:none"
+onchange="cambiarFoto(event)">
+
+<button
+class="btn"
+onclick="document.getElementById('subirFoto').click()">
+📷 Cambiar foto
+</button>
+
+<div class="perfil-info">
+
+<h2>
+<input
+type="text"
+id="nombre"
+value="Elena Velázquez Alvarado"
+disabled>
+</h2>
+
+<p>
+<strong>Edad:</strong>
+<input
+type="number"
+id="edad"
+value="21"
+disabled>
+</p>
+
+<p>
+<strong>Tipo de sangre:</strong>
+<input
+type="text"
+id="sangre"
+value="O+"
+disabled>
+</p>
+
+<p>
+<strong>Teléfono:</strong>
+<input
+type="tel"
+id="telefono"
+value="6641234567"
+disabled>
+</p>
+
+<p>
+<strong>Correo:</strong>
+<input
+type="email"
+id="correo"
+value="elena@email.com"
+disabled>
+</p>
+
+<p>
+<strong>Alergias:</strong>
+<input
+type="text"
+id="alergias"
+value="Ninguna registrada"
+disabled>
+</p>
+
+<p>
+<strong>NSS:</strong>
+<input
+type="text"
+id="nss"
+value="12345678910"
+disabled>
+</p>
+
+<h3 style="margin-top:25px;">📋 Historial médico</h3>
+
+<ul class="historial">
+
+<li>✅ Consulta de medicina general - Enero 2026</li>
+
+<li>💉 Vacuna contra influenza - Febrero 2026</li>
+
+<li>🩸 Análisis de sangre - Marzo 2026</li>
+
+<li>❤️ Consulta de cardiología - Junio 2026</li>
+
+</ul>
+
+<br>
+
+<button
+class="btn"
+onclick="editarPerfil()">
+✏️ Editar perfil
+</button>
+
+<button
+class="btn"
+onclick="guardarPerfil(); alert('El botón funciona');">
+💾 Guardar cambios
+</button>
+</div>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<p>
+© 2026 Hospital Loma Linda | Portal del Paciente
+</p>
+
+<p>
+Desarrollado por Elena Velázquez Alvarado
+</p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

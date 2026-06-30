@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Loma Linda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">
+        <img src="img/logo.jpeg" alt="Logo Hospital">
+
+        <div>
+            <h2>Hospital Loma Linda</h2>
+            <p>Portal del Paciente</p>
+        </div>
+
+    </div>
+
+    <div class="topbar-right">
+
+        <input type="text"
+        placeholder="🔍 Buscar..."
+        class="buscador">
+
+        <span class="icono" onclick="mostrarNotificaciones()">🔔</span>
+        <span
+class="icono"
+onclick="mostrarMensajes()">
+📩
+</span>
+<button class="modo-btn" onclick="cambiarModo()">
+🌙
+</button>
+        <div class="fecha-hora">
+            <span id="fecha"></span><br>
+            <span id="hora"></span>
+        </div>
+
+        <div class="usuario">
+            👤 <span id="nombreUsuario">👤 Paciente</span>
+        </div>
+
+    </div>
+
+</header>
+
+<div class="sidebar">
+
+    <h2>🏥 Loma Linda</h2>
+
+    <a href="index.html">🏠 Inicio</a>
+    <a href="citas.html">📅 Citas</a>
+    <a href="doctores.html">👨‍⚕️ Doctores</a>
+    <a href="chat.html">💬 Chat Médico</a>
+    <a href="perfil.html">👤 Perfil</a>
+    <a href="urgencias.html">🚑 Urgencias</a>
+    <a href="laboratorio.html">🧪 Laboratorio</a>
+    <hr style="margin:20px 0;">
+
+<button
+class="btn"
+style="width:100%;"
+onclick="cerrarSesion()">
+Cerrar sesión
+</button>
+
+</div>
+
+<div class="main">
+
+    <div class="card">
+        <h2>🏥 Hospital Loma Linda</h2>
+        <p>Atención médica integral y gestión de citas.</p>
+    </div>
+
+    <div class="card">
+        <h3>📊 Resumen</h3>
+        <p>📅 Citas programadas: 12</p>
+        <p>👨‍⚕️ Médicos disponibles: 24</p>
+        <p>🏥 Especialidades: 15</p>
+    </div>
+
+    <h1>Bienvenid@ Elena</h1>
+    <div style="text-align:center; margin:35px 0;">
+
+<h2>🤖 ¿Necesitas ayuda?</h2>
+
+<p>Habla con nuestro asistente virtual LomaBot.</p>
+
+<a href="chat.html">
+
+<button class="btn" style="font-size:22px; padding:18px 35px; border-radius:12px; cursor:pointer;">
+
+🩺 Hablar con LomaBot
+<div class="card" style="margin-top:25px;">
+
+<h2>🏥 Bienvenido al Portal del Paciente</h2>
+
+<p>
+
+Desde este portal podrás:
+
+</p>
+
+<ul>
+
+<li>📅 Agendar citas médicas.</li>
+
+<li>👨‍⚕️ Consultar especialistas.</li>
+
+<li>🧪 Revisar resultados de laboratorio.</li>
+
+<li>💬 Recibir orientación con LomaBot.</li>
+
+<li>🚑 Conocer información de Urgencias.</li>
+
+</ul>
+
+</div>
+</button>
+<div style="margin-top:20px; text-align:center;">
+
+<p>✔ Orientación médica básica</p>
+
+<p>✔ Información sobre citas</p>
+
+<p>✔ Especialidades médicas</p>
+
+<p>✔ Laboratorio</p>
+
+<p>✔ Atención 24/7 para urgencias</p>
+
+</div>
+
+</a>
+
+</div>
+    <p style="color:#666; margin-bottom:20px;">
+Esperamos que tengas una excelente experiencia utilizando el Portal del Paciente.
+</p>
+
+    <div class="hero">
+
+        <img src="img/hospital.jpeg" alt="Hospital">
+
+        <div class="hero-texto">
+
+            <h2>Tu salud es nuestra prioridad</h2>
+
+            <p>
+                Agenda citas, consulta especialistas y administra tu información médica desde un solo lugar.
+            </p>
+
+            <button class="btn"
+            onclick="window.location.href='citas.html'">
+                Agendar una cita
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="dashboard">
+
+        <div class="stat-card">
+            <h2>📅</h2>
+            <h3>12</h3>
+            <p>Citas programadas</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>👨‍⚕️</h2>
+            <h3>24</h3>
+            <p>Médicos disponibles</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>❤️</h2>
+            <h3>15</h3>
+            <p>Especialidades</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>🚑</h2>
+            <h3>24 h</h3>
+            <p>Urgencias</p>
+        </div>
+
+    </div>
+    <h2 style="margin-top:40px;">👨‍⚕️ Nuestros Especialistas</h2>
+
+    <div class="doctores-grid">
+
+        <div class="doctor-card">
+            <img src="img/doctora.jpeg" alt="Dra. Ana López">
+            <h3>Dra. Ana López</h3>
+            <p>Especialista en Cardiología</p>
+           <button
+class="btn"
+onclick="window.location.href='doctor-ana.html'">
+Ver perfil
+</button>
+        </div>
+
+        <div class="doctor-card">
+            <img src="img/doctor1.jpeg" alt="Dr. Juan Pérez">
+            <h3>Dr. Juan Pérez</h3>
+            <p>Especialista en Pediatría</p>
+            <button
+class="btn"
+onclick="window.location.href='doctor-juan.html'">
+Ver perfil
+</button>
+        </div>
+
+        <div class="doctor-card">
+            <img src="img/doctor2.jpeg" alt="Dr. Alejandro López">
+            <h3>Dr. Alejandro López</h3>
+            <p>Especialista en Ginecología</p>
+            <button
+class="btn"
+onclick="window.location.href='doctor-alejandro.html'">
+Ver perfil
+</button>
+        </div>
+
+    </div>
+
+    <section class="proxima-cita">
+
+        <h2>📅 Mi próxima cita</h2>
+
+        <div class="cita-card">
+
+            <div class="cita-info">
+                <h3>Cardiología</h3>
+                <p>👨‍⚕️ Dra. Ana López</p>
+                <p>📅 30 de junio de 2026</p>
+                <p>🕙 10:30 AM</p>
+                <p>📍 Consultorio 4</p>
+            </div>
+
+            <button
+class="btn"
+onclick="window.location.href='citas.html'">
+    Ver detalles
+</button>
+
+        </div>
+
+    </section>
+
+</div>
+<footer class="footer">
+
+    <p>
+        © 2026 Hospital Loma Linda |
+        Portal del Paciente
+    </p>
+
+    <p>
+        Desarrollado por
+        Elena Velázquez Alvarado
+    </p>
+
+</footer>
+<script src="app.js"></script>
+
+</body>
+</html>
